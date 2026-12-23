@@ -6,12 +6,6 @@
   Organiza tus actividades, administra tus proyectos y mantén todo bajo control.
 </p>
 
-<p align="center">
-  ![Flutter](https://img.shields.io/badge/Flutter-Framework-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-  ![Dart](https://img.shields.io/badge/Dart-Language-0175C2?style=for-the-badge&logo=dart&logoColor=white)
-  ![Status](https://img.shields.io/badge/Status-In%20Development-orange?style=for-the-badge)
-</p>
-
 ---
 
 ## 📱 Vista previa
